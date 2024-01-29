@@ -34,6 +34,26 @@ This repository contains reusable, tested, and documented Terraform modules for 
 
 See individual module READMEs for detailed usage examples.
 
+## Examples
+
+See `examples/` directory for complete usage examples:
+- `simple-web-app/` - Basic 3-tier application
+- `eks-cluster/` - Full EKS setup with VPC
+- `static-website/` - CloudFront + S3 CDN
+
+## Testing
+
+Modules are tested with Terratest. Run tests:
+
+```bash
+cd test
+go test -v -timeout 30m
+```
+
+## Contributing
+
+This is a personal project. For issues or suggestions, please open an issue.
+
 ## License
 
 MIT
