@@ -18,9 +18,14 @@ This repository contains reusable, tested, and documented Terraform modules for 
 - **CloudFront** - Global CDN distribution
 - **Lambda** - Serverless functions with API Gateway
 - **Route53** - DNS management and routing
-- **S3** - Object storage with encryption
+- **S3** - Object storage with encryption and versioning
 - **IAM** - Identity and Access Management
 - **WAF** - Web Application Firewall with managed rules
+- **SNS** - Simple Notification Service for pub/sub
+- **SQS** - Simple Queue Service with DLQ support
+- **Secrets Manager** - Secrets storage with rotation
+- **KMS** - Key Management Service for encryption
+- **ECR** - Container registry with vulnerability scanning
 
 ### Linode
 - **LKE** - Linode Kubernetes Engine
