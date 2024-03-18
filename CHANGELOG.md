@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2024-03-15
+
+### Added
+- AWS Secrets Manager module with rotation and multi-region replication
+- AWS KMS module with key rotation and multi-region support
+- AWS ECR module with vulnerability scanning and lifecycle policies
+- Comprehensive best practices documentation
+- Architecture guide with reference patterns
+- EditorConfig for consistent formatting
+- Security policy documentation
+- MIT license
+
+### Changed
+- Updated README with complete module list
+- Enhanced documentation across all modules
+- Improved module examples
+
+### Security
+- Added security policy and best practices
+- Enhanced encryption defaults across modules
+
 ## [0.2.0] - 2024-02-20
 
 ### Added
