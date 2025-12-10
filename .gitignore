@@ -39,3 +39,7 @@ Thumbs.db
 # Testing
 .test/
 test-results/
+
+# Private docs
+private/
+AGENTS.md
